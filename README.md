@@ -21,7 +21,7 @@
 
 <h3 align="left">Skills:</h3>
 
-| | |
+| Area | Skills |
 |---|---|
 | **Frontend** | React.js, React Native, Redux, Figma to UI |
 | **Backend** | Node.js, Express, GraphQL, REST APIs, Python, Knex.js |
