@@ -18,6 +18,8 @@ Here are some ideas to get you started:
 <h1 align="center">Hi 👋, I'm Rakesh Kumar Kokkula</h1>
 <h3 align="center">A passionate full stack developer from India</h3>
 
+<p align="center">🌐 <a href="https://rakeshkokkula.github.io/portfolio-3d/"><b>My portfolio: walk through my career in 3D →</b></a></p>
+
 - 🔭 I’m currently working on **React Project**
 
 - 🌱 I’m currently learning **Machine learning**
